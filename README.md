@@ -18,6 +18,7 @@ The implementation is intended to show how the algorithm works. It is not intend
 | `requirements.txt` | Python packages required to run the notebook. |
 | `.gitignore` | Files and folders excluded from version control. |
 | `README.md` | This file. |
+| `img/` | Diagrams used in the notebook (padding layout and one compression round). |
 
 ## Topics Covered
 
